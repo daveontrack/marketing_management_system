@@ -47,3 +47,5 @@ app.*.map.json
 # Local analysis and build logs
 analyze*.txt
 build*_output.txt
+config.bat
+node_modules
